@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Disease Analyzer</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<h1 class="title">Disease Analyzer</h1>
+
+<button class="logout-btn" onclick="logout()">Logout</button>
+
+<div class="card">
+  <h2>Enter Details</h2>
+
+  <input type="text" id="symptoms" placeholder="Symptoms (fever, cough)">
+  
+  <div class="row">
+    <input type="number" id="hr" placeholder="Heart Rate">
+    <input type="number" id="sugar" placeholder="Blood Sugar">
+  </div>
+
+  <div class="row">
+    <input type="number" id="sys" placeholder="BP Systolic">
+    <input type="number" id="dia" placeholder="BP Diastolic">
+  </div>
+
+  <button onclick="analyze()">Analyze</button>
+</div>
+
+<div class="card result-card">
+  <h2>Analysis Result</h2>
+  <div id="result">Your result will appear here...</div>
+</div>
+
+<script src="app.js"></script>
+
+<!-- Protect Page -->
+<script>
+if (!localStorage.getItem("loggedIn")) {
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

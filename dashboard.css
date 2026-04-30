@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #dfe9f3, #eef2f7, #f8fbff);
+}
+
+/* Top Bar */
+.title {
+  text-align: center;
+  padding: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+  position: relative;
+}
+
+/* Logout Button (Top Right Small) */
+.logout-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: auto;
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 8px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+/* Card Layout */
+.card {
+  background: linear-gradient(135deg, #ffffff, #f9fbff);
+  width: 420px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 
+    0 8px 25px rgba(0,0,0,0.08),
+    0 2px 6px rgba(0,0,0,0.05);
+  border-left: 5px solid #007bff;
+}
+
+/* Result Card */
+.result-card {
+  border-left: 5px solid #28a745;
+  background: linear-gradient(135deg, #ffffff, #f4fff6);
+}
+
+/* Headings */
+.card h2 {
+  margin-bottom: 15px;
+  color: #34495e;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 11px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  outline: none;
+  transition: 0.2s;
+  background: #f9fbfd;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0,123,255,0.3);
+  background: white;
+}
+
+/* Row */
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  width: 50%;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,123,255,0.3);
+}
+
+/* Result */
+#result {
+  margin-top: 10px;
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+/* Risk Colors */
+.high { color: #e74c3c; font-weight: bold; }
+.medium { color: #f39c12; font-weight: bold; }
+.low { color: #27ae60; font-weight: bold; }
